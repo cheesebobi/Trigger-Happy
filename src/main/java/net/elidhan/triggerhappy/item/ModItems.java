@@ -68,16 +68,16 @@ public class ModItems
             ModSounds.RIFLE,
             false));
     public static final Item IRON_BULLET = registerItem("iron_bullet", new BulletItem(new FabricItemSettings().maxCount(64),
-            1.5f,
-            4,
+            3.0f,
+            6,
             false));
     public static final Item HIGH_VELOCITY_BULLET = registerItem("high_velocity_bullet", new BulletItem(new FabricItemSettings().maxCount(64),
-            2.5f,
+            7.5f,
             10,
             false));
     public static final Item EXPLOSIVE_BULLET = registerItem("explosive_bullet", new BulletItem(new FabricItemSettings().maxCount(64),
-            1.5f,
-            4,
+            3.0f,
+            5,
             true));
 
     private static Item registerItem(String name, Item item)
